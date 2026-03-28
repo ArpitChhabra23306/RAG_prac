@@ -5,6 +5,8 @@ from langchain_core.messages import HumanMessage, SystemMessage, AIMessage
 from langchain_cohere import CohereEmbeddings
 from langchain_groq import ChatGroq
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
